@@ -1,0 +1,39 @@
+{
+  "dailyData": [
+    {
+      "day": "Mon",
+      "current": { "posRevenue": 1704, "eatclubRevenue": 300, "labourCosts": 600, "cover": 40 },
+      "previous": { "posRevenue": 1550, "eatclubRevenue": 300, "labourCosts": 400, "cover": 40 }
+    },
+    {
+      "day": "Tue",
+      "current": { "posRevenue": 1830, "eatclubRevenue": 350, "labourCosts": 640, "cover": 100 },
+      "previous": { "posRevenue": 1850, "eatclubRevenue": 350, "labourCosts": 450, "cover": 100 }
+    },
+    {
+      "day": "Wed",
+      "current": { "posRevenue": 1840, "eatclubRevenue": 350, "labourCosts": 900, "cover": 200 },
+      "previous": { "posRevenue": 1600, "eatclubRevenue": 292, "labourCosts": 700, "cover": 200 }
+    },
+    {
+      "day": "Thu",
+      "current": { "posRevenue": 1750, "eatclubRevenue": 350, "labourCosts": 640, "cover": 140 },
+      "previous": { "posRevenue": 1530, "eatclubRevenue": 300, "labourCosts": 500, "cover": 140 }
+    },
+    {
+      "day": "Fri",
+      "current": { "posRevenue": 1700, "eatclubRevenue": 300, "labourCosts": 600, "cover": 205 },
+      "previous": { "posRevenue": 1660, "eatclubRevenue": 250, "labourCosts": 450, "cover": 180 }
+    },
+    {
+      "day": "Sat",
+      "current": { "posRevenue": 2150, "eatclubRevenue": 700, "labourCosts": 840, "cover": 90 },
+      "previous": { "posRevenue": 2000, "eatclubRevenue": 590, "labourCosts": 700, "cover": 80 }
+    },
+    {
+      "day": "Sun",
+      "current": { "posRevenue": 2250, "eatclubRevenue": 400, "labourCosts": 1200, "cover": 96 },
+      "previous": { "posRevenue": 2290, "eatclubRevenue": 420, "labourCosts": 1000, "cover": 80 }
+    }
+  ]
+}
